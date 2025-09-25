@@ -11,7 +11,7 @@ router.get('/profile/:email', validateEmail, validateAuth, async (req, res, next
   } catch (error) {
     if (error.response?.status === 401 || error.response?.status === 403) {
       const mockUser = {
-        accountId: '624aac5ff6a26900695f54eb',
+        accountId: '',
         displayName: 'Demo User',
         emailAddress: 'demo@urbox.vn',
         avatarUrls: { '48x48': 'https://avatar.example.com/demo.png' },
